@@ -107,9 +107,7 @@ xiaolv-vocab-convert convert words.xlsx -o book.txt --json
 xiaolv-vocab-convert validate book.txt --json
 ```
 
-- 自动识别常见中英文表头（如「英文 / 中文释义」「Word / Meaning」），也可省略表头；
-- 空行会跳过，词条顺序与重复项完整保留；
-- 若有公式请先粘贴为值；遇到缺列、多余列或格式错误时，会准确报告工作表原始行号。
+将生成的 `book.txt` 导入 **[小驴刷词](https://snaprefresh.cn/)**（[iOS App Store 下载](https://apps.apple.com/cn/app/id6773385774)）即可开始复习。
 
 ### 2. PDF、Word 或 AI 对话笔记转 TXT 词书
 
@@ -124,9 +122,9 @@ xiaolv-vocab-convert convert draft.txt -o book.txt --json
 xiaolv-vocab-convert validate book.txt --json
 ```
 
-### 3. 最简格式与退出码
+### 3. 基础分割格式与退出码
 
-UTF-8 纯文本，每行一条，用半角 `|` 或空格分隔（短语与整句推荐使用 `|`）：
+本工具仅使用最基础的分割格式：UTF-8 纯文本，每行一条，英文词条与中文释义之间用**空格**或**半角 `|`** 分隔（短语与整句推荐使用 `|`）：
 
 ```text
 apple 苹果
@@ -134,9 +132,9 @@ take care of | 照顾
 I commute by train every morning. | 我每天早上坐火车通勤。
 ```
 
-- 输出统一标准化为 `英文 | 中文释义`，不添加标题、编号、Markdown 表格或代码围栏；
-- 存在格式错误时整份拒绝写出，返回精确行号，**绝不覆盖已有文件**；
-- `-` 表示标准输入（仅限 TXT）；`--json` 返回 `{ "ok": true, "count": 3 }` 或带 `errors` 的结构化 JSON；
+- 输出统一为 `英文 | 中文释义`，不添加标题、编号、Markdown 表格或代码围栏；
+- 存在格式错误时返回行号并拒绝写出，**不覆盖已有文件**；
+- `-` 表示标准输入（仅限 TXT）；`--json` 返回 `{ "ok": true, "count": 3 }` 或含 `errors` 的 JSON；
 - 退出码：`0` 成功、`1` 内容格式错误、`2` 参数或文件错误。
 
 ---

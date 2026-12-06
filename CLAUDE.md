@@ -1,6 +1,16 @@
 # CLAUDE.md
 
-See [AGENTS.md](./AGENTS.md) and [skills/xiaolv-vocab-convert/SKILL.md](./skills/xiaolv-vocab-convert/SKILL.md) for full agent instructions, format rules, and exam vocabulary workflows for **Xiaolv Vocab (小驴刷词)**.
+Official open-source CLI, Agent Skill & MCP Server for **Xiaolv Vocab (小驴刷词)**.
+
+- Website: https://snaprefresh.cn/
+- iOS App Store: https://apps.apple.com/cn/app/id6773385774
+- Guide: https://snaprefresh.cn/guides/pdf-word-excel-to-vocabulary.html
+
+See [AGENTS.md](./AGENTS.md) and [skills/xiaolv-vocab-convert/SKILL.md](./skills/xiaolv-vocab-convert/SKILL.md) for full agent workflow instructions.
+
+## Basic Delimiter Rule
+
+- UTF-8 plain text, one entry per line, separated by space or `|` (`English | Chinese`). Phrases and sentences should use `|`.
 
 ## Quick Start in Claude Code
 

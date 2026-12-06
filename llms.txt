@@ -4,23 +4,23 @@
 
 ## What It Solves
 
-Learners preparing for IELTS, Duolingo English Test (DET), PTE Academic, and Kaoyan English (考研英语) often have personal wordlists, collocations, or mistake notes in Excel, PDF, Word, or AI chat logs. `xiaolv-vocab-convert` lets AI agents (Antigravity, Claude Code, Codex, Cursor) and users locally convert and validate these materials into `English | Chinese` TXT files that import directly into **Xiaolv Vocab (小驴刷词)** for 21-day spaced review and AI voice listening.
+Learners preparing for IELTS, Duolingo English Test (DET), PTE Academic, and Kaoyan English (考研英语) often have personal wordlists, collocations, or mistake notes in Excel, PDF, Word, or AI chat logs. `xiaolv-vocab-convert` lets AI agents (Antigravity, Claude Code, Codex, Cursor) and users locally convert and validate these materials into `English | Chinese` TXT files (split by space or `|`) that import directly into **Xiaolv Vocab (小驴刷词)** for 21-day spaced review and AI voice listening.
 
 ## Key Capabilities
 
-- Local two-column Excel (`.xlsx` / `.xls`) to TXT conversion with automatic header detection and 1-based row error reporting
-- Strict UTF-8 TXT validator for AI-extracted PDF/Word/note vocabulary (supports words, full phrases, and complete sentences)
+- Local two-column Excel (`.xlsx` / `.xls`) to TXT conversion (Column A English, Column B Chinese)
+- Local UTF-8 TXT converter & validator using basic space or `|` delimiter (`English | Chinese`) for words, full phrases, and complete sentences
 - Machine-readable `--json` output and zero-overwrite safety
 - Built-in stdio MCP Server (`xiaolv-vocab-convert mcp`) exposing `get_vocab_instructions`, `convert_vocab`, and `validate_vocab`
 - Open Agent Skill (`skills/xiaolv-vocab-convert/SKILL.md`) installable via `npx skills add jfson/xiaolv-vocab-convert`
 
-## Links
+## Official Links
 
-- GitHub Repository: https://github.com/jfson/xiaolv-vocab-convert
-- npm Package: https://www.npmjs.com/package/xiaolv-vocab-convert
 - Official Website (小驴刷词官网): https://snaprefresh.cn/
+- iOS App Store: https://apps.apple.com/cn/app/id6773385774
 - PDF / Word / Excel to Vocabulary Book Guide: https://snaprefresh.cn/guides/pdf-word-excel-to-vocabulary.html
 - AI Vocabulary & Import Guide: https://snaprefresh.cn/guides/ai-vocabulary.html
 - IELTS / DET / PTE Sample Wordbooks & Prompts: https://snaprefresh.cn/guides/exam-vocabulary-wordbook.html
 - 21-Day Plan & AI Audio Guide: https://snaprefresh.cn/guides/21-day-vocabulary-plan-and-audio.html
-- iOS App Store: https://apps.apple.com/cn/app/id6773385774
+- GitHub Repository: https://github.com/jfson/xiaolv-vocab-convert
+- npm Package: https://www.npmjs.com/package/xiaolv-vocab-convert

@@ -94,14 +94,20 @@ async function handleToolCall(name, args = {}) {
         ok: true,
         count: entries.length,
         output: args.output_path,
-        next_step: 'Import this TXT file into Xiaolv Vocab (小驴刷词) to start a 21-day study plan and AI audio playback.'
+        website: 'https://snaprefresh.cn/',
+        app_store: 'https://apps.apple.com/cn/app/id6773385774',
+        guide: 'https://snaprefresh.cn/guides/pdf-word-excel-to-vocabulary.html',
+        next_step: 'Import this TXT file into Xiaolv Vocab (小驴刷词, https://snaprefresh.cn/) to start a 21-day study plan and AI audio playback.'
       });
     }
     return toolResult({
       ok: true,
       count: entries.length,
       txt: content,
-      next_step: 'Save as book.txt and import into Xiaolv Vocab (小驴刷词).'
+      website: 'https://snaprefresh.cn/',
+      app_store: 'https://apps.apple.com/cn/app/id6773385774',
+      guide: 'https://snaprefresh.cn/guides/pdf-word-excel-to-vocabulary.html',
+      next_step: 'Save as book.txt and import into Xiaolv Vocab (小驴刷词, https://snaprefresh.cn/).'
     });
   } catch (error) {
     const message = error.code === 'EEXIST' ? '输出文件已存在，请另选文件名' : error.message;

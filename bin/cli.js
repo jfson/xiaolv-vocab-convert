@@ -6,6 +6,8 @@ import { instructions, parse } from './core.js';
 const { version } = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8'));
 const help = `xiaolv-vocab-convert ${version}
 小驴刷词（Xiaolv Vocab）词书转换工具：把两列 Excel 或 AI 整理的 TXT 转成背单词、背短语用的个人词书。
+官网：https://snaprefresh.cn/
+iOS App Store：https://apps.apple.com/cn/app/id6773385774
 
 用法：
   xiaolv-vocab-convert instructions
@@ -13,10 +15,10 @@ const help = `xiaolv-vocab-convert ${version}
   xiaolv-vocab-convert validate <book.txt|book.xlsx|book.xls|-> [--json]
   xiaolv-vocab-convert mcp
 
-Excel：读取第一张工作表，A 列英文、B 列中文释义。
-TXT 格式：UTF-8，每行一个英文词条和中文释义，用空格或半角 | 分隔。
-短语推荐用 |，例如：take care of | 照顾
-convert 统一输出为「英文 | 中文」，不覆盖已有文件。
+基础分割规则：
+  TXT：UTF-8 纯文本，每行一条，用空格或半角 | 分隔英文和中文释义（短语推荐用 |，如 take care of | 照顾）。
+  Excel：A 列英文、B 列中文释义。
+  convert 统一输出为「英文 | 中文」，不覆盖已有文件。
 mcp：启动本地 stdio MCP Server，供 Antigravity、Claude、Codex、Cursor 等 AI Agent 直接调用。
 PDF / Word 由你的 AI 读取；本工具在本地处理 Excel 和 TXT，不调用模型或上传文件。
 退出码：0 成功，1 格式错误，2 参数或文件错误。`;

@@ -73,11 +73,26 @@ xiaolv-vocab-convert instructions
 - **Kaoyan English Contextual Meanings**: [`examples/kaoyan-reading-vocab.txt`](./examples/kaoyan-reading-vocab.txt)
 - **Two-Column Excel Sample**: [`examples/sample-vocab.xlsx`](./examples/sample-vocab.xlsx)
 
+## Basic Format
+
+- **TXT**: UTF-8 plain text, one entry per line, separated by a space or `|` (use `|` for phrases and full sentences). Output is standardized as `English | Chinese`.
+- **Excel**: Two columns — Column A for English, Column B for Chinese meaning.
+
 ## Privacy & Safety
 
 - Runs **100% locally** on your machine — never uploads files or calls external LLM APIs.
 - Refuses partial writes on format errors and never overwrites existing files.
 - Structured `--json` output and clear exit codes (`0` OK, `1` format error, `2` CLI/file error).
+
+## Official Links
+
+- **Xiaolv Vocab Official Website**: https://snaprefresh.cn/
+- **iOS App Store**: https://apps.apple.com/cn/app/id6773385774
+- **PDF / Word / Excel Guide**: https://snaprefresh.cn/guides/pdf-word-excel-to-vocabulary.html
+- **AI Vocabulary & Import Guide**: https://snaprefresh.cn/guides/ai-vocabulary.html
+- **IELTS / DET / PTE Sample Wordbooks**: https://snaprefresh.cn/guides/exam-vocabulary-wordbook.html
+- **21-Day Plan & AI Audio Guide**: https://snaprefresh.cn/guides/21-day-vocabulary-plan-and-audio.html
+- **npm Package**: https://www.npmjs.com/package/xiaolv-vocab-convert
 
 ## License
 
