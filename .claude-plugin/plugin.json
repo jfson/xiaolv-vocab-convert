@@ -1,0 +1,22 @@
+{
+  "name": "xiaolv-vocab-convert",
+  "version": "0.3.0",
+  "description": "Convert two-column Excel, PDF, Word, or study notes into validated TXT vocabulary books for Xiaolv Vocab (小驴刷词) — CLI, Agent Skill & MCP Server.",
+  "author": {
+    "name": "Xiaolv Vocab (小驴刷词)",
+    "url": "https://snaprefresh.cn/"
+  },
+  "homepage": "https://snaprefresh.cn/guides/pdf-word-excel-to-vocabulary.html",
+  "repository": "https://github.com/jfson/xiaolv-vocab-convert",
+  "license": "MIT",
+  "keywords": [
+    "xiaolv-vocab",
+    "vocabulary",
+    "flashcards",
+    "ielts",
+    "det",
+    "pte",
+    "excel-to-txt",
+    "mcp"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "xiaolv-vocab-marketplace",
+  "owner": {
+    "name": "Xiaolv Vocab (小驴刷词)",
+    "url": "https://snaprefresh.cn/"
+  },
+  "plugins": [
+    {
+      "name": "xiaolv-vocab-convert",
+      "source": "./",
+      "description": "Convert Excel, PDF, Word, or study notes into validated TXT vocabulary books for Xiaolv Vocab (小驴刷词). Includes CLI, Agent Skill, and stdio MCP Server.",
+      "version": "0.3.0"
+    }
+  ]
+}

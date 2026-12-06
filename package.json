@@ -1,0 +1,84 @@
+{
+  "name": "xiaolv-vocab-convert",
+  "version": "0.3.0",
+  "description": "小驴刷词（Xiaolv Vocab）开源 AI Agent 词书转换 CLI & MCP Server。将两列 Excel 或 AI 从 PDF、Word 整理的单词、短语和整句转成 TXT，导入 App 按 21 天计划复习与 AI 语音听读，支持 Antigravity、Claude、Codex、Cursor，适用于雅思、DET、PTE 与考研英语。",
+  "type": "module",
+  "bin": {
+    "xiaolv-vocab-convert": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "llms.txt",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "author": "Xiaolv Vocab (小驴刷词) <https://snaprefresh.cn/>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jfson/xiaolv-vocab-convert.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jfson/xiaolv-vocab-convert/issues"
+  },
+  "homepage": "https://snaprefresh.cn/guides/pdf-word-excel-to-vocabulary.html",
+  "keywords": [
+    "小驴刷词",
+    "背单词",
+    "背短语",
+    "词书导入",
+    "词书转换",
+    "Excel转TXT",
+    "Excel转词书",
+    "PDF转词书",
+    "Word转词书",
+    "AI背单词",
+    "21天背单词",
+    "短语导入",
+    "例句朗读",
+    "AI语音背单词",
+    "雅思",
+    "考研英语",
+    "PTE",
+    "DET",
+    "xiaolv",
+    "xiaolv-vocab",
+    "vocabulary",
+    "vocab-book",
+    "flashcards",
+    "english-flashcards",
+    "ielts-vocabulary",
+    "duolingo-english-test",
+    "pte-academic",
+    "excel-to-txt",
+    "xlsx",
+    "txt",
+    "cli",
+    "ai-agent",
+    "agent-skill",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "cursor"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dependencies": {
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
